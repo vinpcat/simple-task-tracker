@@ -1,3 +1,6 @@
+import os
+os.environ["TASKS_DB"] = "test_tasks.db"
+
 import unittest
 import json
 from app import app
